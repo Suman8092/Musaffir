@@ -1,0 +1,1 @@
+Add your images here (profile.jpg, project images). Replace paths in components/pages if you add images.
